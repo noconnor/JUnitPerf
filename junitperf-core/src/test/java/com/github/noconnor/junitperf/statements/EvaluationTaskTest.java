@@ -21,7 +21,7 @@ import static org.mockito.Mockito.doThrow;
 import static org.mockito.Mockito.never;
 import static org.mockito.Mockito.times;
 import static org.mockito.Mockito.verify;
-import static org.mockito.Mockito.verifyZeroInteractions;
+import static org.mockito.Mockito.verifyNoInteractions;
 import static org.mockito.Mockito.when;
 
 public class EvaluationTaskTest extends BaseTest {
@@ -141,7 +141,7 @@ public class EvaluationTaskTest extends BaseTest {
     setExecutionCount(10);
     task = new EvaluationTask(statementMock, null, terminatorMock, statsMock, 100, 0);
     task.run();
-    verifyZeroInteractions(statsMock);
+    verifyNoInteractions(statsMock);
   }
 
   @Test

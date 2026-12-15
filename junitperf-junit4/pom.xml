@@ -9,10 +9,6 @@
     <modelVersion>4.0.0</modelVersion>
     <artifactId>junitperf</artifactId>
 
-    <properties>
-        <junit.version>4.13.2</junit.version>
-    </properties>
-
     <dependencies>
         <dependency>
             <groupId>com.github.noconnor</groupId>
@@ -22,7 +18,7 @@
         <dependency>
             <groupId>junit</groupId>
             <artifactId>junit</artifactId>
-            <version>${junit.version}</version>
+            <version>${junit4.version}</version>
         </dependency>
     </dependencies>
 
