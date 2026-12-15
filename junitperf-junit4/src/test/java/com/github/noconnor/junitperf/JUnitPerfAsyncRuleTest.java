@@ -14,7 +14,7 @@ import com.github.noconnor.junitperf.reporting.ReportGenerator;
 import com.github.noconnor.junitperf.statistics.StatisticsCalculator;
 
 import static org.hamcrest.CoreMatchers.is;
-import static org.hamcrest.junit.MatcherAssert.assertThat;
+import static org.hamcrest.MatcherAssert.assertThat;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 

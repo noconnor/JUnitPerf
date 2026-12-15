@@ -10,9 +10,9 @@
     <artifactId>junitperf-junit5</artifactId>
 
     <properties>
-        <junit.jupiter.version>5.9.0</junit.jupiter.version>
-        <junit.jupiter.suite.api.version>1.9.3</junit.jupiter.suite.api.version>
-        <mockito.junit.version>3.6.28</mockito.junit.version>
+        <junit.jupiter.version>5.14.5</junit.jupiter.version>
+        <junit.jupiter.suite.api.version>1.14.5</junit.jupiter.suite.api.version>
+        <mockito.junit.version>4.11.0</mockito.junit.version>
     </properties>
 
     <dependencies>
